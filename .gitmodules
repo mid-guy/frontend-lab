@@ -1,0 +1,9 @@
+[submodule "ues-lw-query"]
+	path = ues-lw-query
+	url = https://github.com/mid-guy/ues-lw-query.git
+[submodule "use-async-fn"]
+	path = use-async-fn
+	url = https://github.com/mid-guy/use-async-fn.git
+[submodule "i18n-generator"]
+	path = i18n-generator
+	url = https://github.com/mid-guy/i18n-generator.git
